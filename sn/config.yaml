@@ -5,8 +5,10 @@ fschain:
   dial_timeout: 20s
 
 control:
+  authorized_keys:
+    - "022bb4041c50d607ff871dec7e4cd7778388e0ea6849d84ccbd9aa8f32e16a8131"
   grpc:
-    endpoint: localhost:16513
+    endpoint: 0.0.0.0:16513
 
 node:
   wallet:

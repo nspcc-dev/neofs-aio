@@ -65,6 +65,18 @@ Updating NeoFS epoch to 2
 
 Now everything is ready to serve your requests.
 
+# Control service
+
+The storage node's control service is exposed on port 16513 and can be reached
+from the host. Requests must be signed with the storage node's own key
+(`sn/wallet.json`, empty password). See `control.authorized_keys` in `sn/config.yaml`.
+
+``` sh
+$ neofs-cli control healthcheck --endpoint localhost:16513 -c sn/cli-cfg.yaml -w sn/wallet.json
+Network status: ONLINE
+Health status: READY
+```
+
 # Systemd unit setup
 
 You may find useful to put your NeoFS Deployment under Systemd management and
